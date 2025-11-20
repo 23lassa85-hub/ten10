@@ -1,0 +1,14 @@
+C:\Users\andre\OneDrive\Рабочий стол\444\bin\Debug\net9.0\444.exe
+C:\Users\andre\OneDrive\Рабочий стол\444\bin\Debug\net9.0\444.deps.json
+C:\Users\andre\OneDrive\Рабочий стол\444\bin\Debug\net9.0\444.runtimeconfig.json
+C:\Users\andre\OneDrive\Рабочий стол\444\bin\Debug\net9.0\444.dll
+C:\Users\andre\OneDrive\Рабочий стол\444\bin\Debug\net9.0\444.pdb
+C:\Users\andre\OneDrive\Рабочий стол\444\obj\Debug\net9.0\444.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\andre\OneDrive\Рабочий стол\444\obj\Debug\net9.0\444.AssemblyInfoInputs.cache
+C:\Users\andre\OneDrive\Рабочий стол\444\obj\Debug\net9.0\444.AssemblyInfo.cs
+C:\Users\andre\OneDrive\Рабочий стол\444\obj\Debug\net9.0\444.csproj.CoreCompileInputs.cache
+C:\Users\andre\OneDrive\Рабочий стол\444\obj\Debug\net9.0\444.dll
+C:\Users\andre\OneDrive\Рабочий стол\444\obj\Debug\net9.0\refint\444.dll
+C:\Users\andre\OneDrive\Рабочий стол\444\obj\Debug\net9.0\444.pdb
+C:\Users\andre\OneDrive\Рабочий стол\444\obj\Debug\net9.0\444.genruntimeconfig.cache
+C:\Users\andre\OneDrive\Рабочий стол\444\obj\Debug\net9.0\ref\444.dll
